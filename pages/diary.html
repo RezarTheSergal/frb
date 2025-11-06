@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Дневник учебного прогресса и текущие курсы">
+    <title>Портфолио - Дневник</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="icon" href="../images/icons/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+    
+    <div class="page">
+        <header class="header" role="banner">
+            <div class="header__container">
+                <h1 class="header__title">Моё портфолио</h1>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему оформления" aria-pressed="false">
+                    <span aria-hidden="true">🌙</span>
+                    <span class="sr-only">Переключить тему оформления</span>
+                </button>
+            </div>
+        </header>
+
+        <nav class="nav" role="navigation" aria-label="Основная навигация">
+            <div class="nav__container">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a class="nav__link" href="../index.html">Главная</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link nav__link--active" href="diary.html" aria-current="page">Дневник</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="projects.html">Проекты</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="content" id="main-content" role="main">
+            <section class="section diary" aria-labelledby="diary-title">
+                <h2 class="section__title" id="diary-title">Мой учебный прогресс</h2>
+                
+                <div class="entries" role="feed" aria-label="Записи дневника">
+                    <article class="entry entry--completed" aria-labelledby="entry1-title">
+                        <time class="entry__date" datetime="2024-10-10">10 октября 2024</time>
+                        <div class="entry__content">
+                            <h3 class="entry__title" id="entry1-title">Верстка сайта</h3>
+                            <span class="entry__status entry__status--done" role="status" aria-label="Статус: завершено">
+                                Завершено
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="entry entry--completed" aria-labelledby="entry2-title">
+                        <time class="entry__date" datetime="2024-10-10">10 октября 2024</time>
+                        <div class="entry__content">
+                            <h3 class="entry__title" id="entry2-title">Изучение JavaScript</h3>
+                            <span class="entry__status entry__status--done" role="status" aria-label="Статус: завершено">
+                                Завершено
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="entry entry--progress" aria-labelledby="entry3-title">
+                        <time class="entry__date" datetime="2024-09-18">18 сентября 2024</time>
+                        <div class="entry__content">
+                            <h3 class="entry__title" id="entry3-title">Улучшение навыков владения CSS</h3>
+                            <span class="entry__status entry__status--inprogress" role="status" aria-label="Статус: в процессе">
+                                В процессе
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="entry entry--progress" aria-labelledby="entry4-title">
+                        <time class="entry__date" datetime="2024-08-15">15 августа 2024</time>
+                        <div class="entry__content">
+                            <h3 class="entry__title" id="entry4-title">Разработка сайта</h3>
+                            <span class="entry__status entry__status--inprogress" role="status" aria-label="Статус: в процессе">
+                                В процессе
+                            </span>
+                        </div>
+                    </article>
+                </div>
+
+                <button class="button" onclick="openAddEntryModal()" aria-label="Открыть форму добавления новой записи в дневник">
+                    Добавить запись
+                </button>
+            </section>
+
+            <section class="section courses" aria-labelledby="courses-title">
+                <h2 class="section__title" id="courses-title">Текущие курсы</h2>
+                <div class="skills__list">
+                    <div class="skill">
+                        <label class="skill__label" for="course1-progress" id="course1-label">Веб-разработка</label>
+                        <div class="progress" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-labelledby="course1-label" aria-describedby="course1-value">
+                            <div class="progress__bar progress__bar--course1" id="course1-progress" data-progress="90">
+                                <span class="progress__value" id="course1-value">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <label class="skill__label" for="course3-progress" id="course3-label">Unity</label>
+                        <div class="progress" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-labelledby="course3-label" aria-describedby="course3-value">
+                            <div class="progress__bar progress__bar--course3" id="course3-progress" data-progress="85">
+                                <span class="progress__value" id="course3-value">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <label class="skill__label" for="substance-progress" id="substance-label">Substance Painter</label>
+                        <div class="progress" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-labelledby="substance-label" aria-describedby="substance-value">
+                            <div class="progress__bar progress__bar--substance" id="substance-progress" data-progress="65">
+                                <span class="progress__value" id="substance-value">65%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer" role="contentinfo">
+            <div class="footer__container">
+                <p class="footer__text">&copy; 2025 Моё портфолио.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно добавления записи -->
+    <dialog class="modal" id="addEntryModal" aria-labelledby="addEntryTitle" aria-modal="true" role="dialog">
+        <div class="modal__content">
+            <button class="modal__close" onclick="closeAddEntryModal()" aria-label="Закрыть модальное окно">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <h3 class="modal__title" id="addEntryTitle">Добавить запись в дневник</h3>
+            
+            <form class="form" onsubmit="addEntry(event)" novalidate aria-labelledby="addEntryTitle">
+                <fieldset class="form__fieldset">
+                    <legend class="sr-only">Информация о записи</legend>
+                    
+                    <div class="form__group">
+                        <label class="form__label" for="entryDate">
+                            Дата <abbr title="обязательное поле" aria-label="обязательное поле">*</abbr>
+                        </label>
+                        <input 
+                            class="form__input" 
+                            type="date" 
+                            id="entryDate" 
+                            name="date"
+                            required 
+                            aria-required="true" 
+                            aria-invalid="false"
+                            aria-describedby="dateError dateHint">
+                        <span class="form__hint" id="dateHint">Выберите дату записи</span>
+                        <span class="form__error" id="dateError" role="alert" aria-live="polite"></span>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label class="form__label" for="entryTitle">
+                            Название <abbr title="обязательное поле" aria-label="обязательное поле">*</abbr>
+                        </label>
+                        <input 
+                            class="form__input" 
+                            type="text" 
+                            id="entryTitle" 
+                            name="title"
+                            required 
+                            minlength="3" 
+                            maxlength="100"
+                            aria-required="true" 
+                            aria-invalid="false"
+                            aria-describedby="titleError titleHint" 
+                            placeholder="Например: Изучение React">
+                        <span class="form__hint" id="titleHint">Краткое описание задачи (минимум 3 символа)</span>
+                        <span class="form__error" id="titleError" role="alert" aria-live="polite"></span>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label class="form__label" for="entryStatus">
+                            Статус <abbr title="обязательное поле" aria-label="обязательное поле">*</abbr>
+                        </label>
+                        <select 
+                            class="form__input" 
+                            id="entryStatus" 
+                            name="status"
+                            required 
+                            aria-required="true"
+                            aria-invalid="false"
+                            aria-describedby="statusError statusHint">
+                            <option value="">Выберите статус</option>
+                            <option value="done">Завершено</option>
+                            <option value="progress">В процессе</option>
+                        </select>
+                        <span class="form__hint" id="statusHint">Текущий статус выполнения задачи</span>
+                        <span class="form__error" id="statusError" role="alert" aria-live="polite"></span>
+                    </div>
+
+                    <p class="form__required-note" aria-label="Примечание об обязательных полях">
+                        <abbr title="обязательное поле">*</abbr> — обязательные поля
+                    </p>
+                    
+                    <div class="form__actions">
+                        <button class="button" type="submit" aria-label="Добавить запись в дневник">
+                            <span aria-hidden="true">✓</span> Добавить
+                        </button>
+                        <button class="button button--secondary" type="button" onclick="closeAddEntryModal()" aria-label="Отменить и закрыть окно">
+                            <span aria-hidden="true">✕</span> Отменить
+                        </button>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+    </dialog>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Портфолио Кочегарова Михаила - веб-разработка, 3D-контент, Unity">
+    <title>Портфолио - Главная</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="icon" href="./images/icons/favicon.ico" type="image/x-icon">
+    <link rel="preload" as="image" href="./images/image.avif" type="image/avif">
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+    
+    <div class="page">
+        <header class="header" role="banner">
+            <div class="header__container">
+                <h1 class="header__title">Моё портфолио</h1>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему оформления" aria-pressed="false">
+                    <span aria-hidden="true">🌙</span>
+                    <span class="sr-only">Переключить тему оформления</span>
+                </button>
+            </div>
+        </header>
+
+        <nav class="nav" role="navigation" aria-label="Основная навигация">
+            <div class="nav__container">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a class="nav__link nav__link--active" href="index.html" aria-current="page">Главная</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="pages/diary.html">Дневник</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="pages/projects.html">Проекты</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="pages/contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="content" id="main-content" role="main">
+            <section class="section student" aria-labelledby="student-title">
+                <h2 class="section__title" id="student-title">Информация о студенте</h2>
+                <div class="student__content">
+                    <div class="student__photo-wrapper">
+                        <img 
+                            class="student__photo" 
+                            src="./images/image.avif"
+                            srcset="./images/image.avif 1x, ./images/image@2x.avif 2x"
+                            alt="Кочегаров Михаил Владимирович"
+                            width="200"
+                            height="200"
+                            loading="eager">
+                    </div>
+                    <div class="student__info">
+                        <p class="student__text"><strong>Кочегаров Михаил Владимирович</strong></p>
+                        <p class="student__text">Группа: ЭФБО-04-24</p>
+                        <p class="student__description">Увлекаюсь веб-разработкой, созданием 3D-контента, рисованием и готовкой</p>
+                        <a href="assets/resume.pdf" class="button" download aria-label="Скачать резюме в формате PDF">
+                            Скачать резюме
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section skills" aria-labelledby="skills-title">
+                <h2 class="section__title" id="skills-title">Мои навыки</h2>
+                <div class="skills__list">
+                    <div class="skill">
+                        <label class="skill__label" for="html-progress" id="html-label">HTML</label>
+                        <div class="progress" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-labelledby="html-label" aria-describedby="html-value">
+                            <div class="progress__bar progress__bar--html" id="html-progress" data-progress="90">
+                                <span class="progress__value" id="html-value">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <label class="skill__label" for="css-progress" id="css-label">CSS</label>
+                        <div class="progress" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-labelledby="css-label" aria-describedby="css-value">
+                            <div class="progress__bar progress__bar--css" id="css-progress" data-progress="85">
+                                <span class="progress__value" id="css-value">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <label class="skill__label" for="js-progress" id="js-label">JavaScript</label>
+                        <div class="progress" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-labelledby="js-label" aria-describedby="js-value">
+                            <div class="progress__bar progress__bar--js" id="js-progress" data-progress="70">
+                                <span class="progress__value" id="js-value">70%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <label class="skill__label" for="csharp-progress" id="csharp-label">C#</label>
+                        <div class="progress" role="progressbar" aria-valuenow="89" aria-valuemin="0" aria-valuemax="100" aria-labelledby="csharp-label" aria-describedby="csharp-value">
+                            <div class="progress__bar progress__bar--csharp" id="csharp-progress" data-progress="89">
+                                <span class="progress__value" id="csharp-value">89%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <label class="skill__label" for="substance-progress" id="substance-label">Substance Painter</label>
+                        <div class="progress" role="progressbar" aria-valuenow="47" aria-valuemin="0" aria-valuemax="100" aria-labelledby="substance-label" aria-describedby="substance-value">
+                            <div class="progress__bar progress__bar--substance" id="substance-progress" data-progress="47">
+                                <span class="progress__value" id="substance-value">47%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section projects-preview" aria-labelledby="projects-title">
+                <h2 class="section__title" id="projects-title">Лучшие проекты</h2>
+                <div class="cards projects-container">
+                    <article class="card">
+                        <h3 class="card__title">Личный сайт</h3>
+                        <p class="card__description">Сайт-портфолио на HTML, CSS и JavaScript с адаптивным дизайном</p>
+                    </article>
+                    <article class="card">
+                        <h3 class="card__title">Сайт для группы в VK</h3>
+                        <p class="card__description">Сайт по предоставлению услуг по покраске персонажей для VRChat</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer" role="contentinfo">
+            <div class="footer__container">
+                <p class="footer__text">&copy; 2025 Моё портфолио.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

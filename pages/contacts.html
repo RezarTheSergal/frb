@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Контактная информация и форма обратной связи">
+    <title>Портфолио - Контакты</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="icon" href="../images/icons/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+    
+    <div class="page">
+        <header class="header" role="banner">
+            <div class="header__container">
+                <h1 class="header__title">Моё портфолио</h1>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему оформления" aria-pressed="false">
+                    <span aria-hidden="true">🌙</span>
+                    <span class="sr-only">Переключить тему оформления</span>
+                </button>
+            </div>
+        </header>
+
+        <nav class="nav" role="navigation" aria-label="Основная навигация">
+            <div class="nav__container">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a class="nav__link" href="../index.html">Главная</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="diary.html">Дневник</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="projects.html">Проекты</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link nav__link--active" href="contacts.html" aria-current="page">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="content" id="main-content" role="main">
+            <section class="section contacts" aria-labelledby="contact-form-title">
+                <h2 class="section__title" id="contact-form-title">Свяжитесь со мной</h2>
+                
+                <form class="form form--contact" onsubmit="handleContactForm(event)" novalidate aria-labelledby="contact-form-title">
+                    <fieldset class="form__fieldset">
+                        <legend class="sr-only">Контактная информация</legend>
+                        
+                        <div class="form__group">
+                            <label class="form__label" for="contactName">
+                                Имя <abbr title="обязательное поле" aria-label="обязательное поле">*</abbr>
+                            </label>
+                            <input 
+                                class="form__input" 
+                                type="text" 
+                                id="contactName" 
+                                name="name" 
+                                required 
+                                minlength="2"
+                                maxlength="100"
+                                aria-required="true"
+                                aria-invalid="false"
+                                aria-describedby="nameError nameHint"
+                                placeholder="Иван Иванов"
+                                autocomplete="name">
+                            <span class="form__error" id="nameError" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form__group">
+                            <label class="form__label" for="contactEmail">
+                                Email <abbr title="обязательное поле" aria-label="обязательное поле">*</abbr>
+                            </label>
+                            <input 
+                                class="form__input" 
+                                type="email" 
+                                id="contactEmail" 
+                                name="email" 
+                                required
+                                aria-required="true"
+                                aria-invalid="false"
+                                aria-describedby="emailError emailHint"
+                                placeholder="ivan@example.com"
+                                autocomplete="email">
+                            <span class="form__error" id="emailError" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form__group">
+                            <label class="form__label" for="contactMessage">
+                                Сообщение <abbr title="обязательное поле" aria-label="обязательное поле">*</abbr>
+                            </label>
+                            <textarea 
+                                class="form__textarea" 
+                                id="contactMessage" 
+                                name="message" 
+                                rows="6" 
+                                required 
+                                minlength="10"
+                                maxlength="1000"
+                                aria-required="true"
+                                aria-invalid="false"
+                                aria-describedby="messageError messageHint"
+                                placeholder="Расскажите о вашем вопросе или проекте..."></textarea>
+                            <span class="form__hint" id="messageHint">Минимум 10 символов, максимум 1000</span>
+                            <span class="form__error" id="messageError" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <p class="form__required-note" aria-label="Примечание об обязательных полях">
+                            <abbr title="обязательное поле">*</abbr> — обязательные поля
+                        </p>
+
+                        <button class="button" type="submit" aria-label="Отправить сообщение">
+                            Отправить сообщение
+                        </button>
+                    </fieldset>
+                    
+                    <div id="formSuccess" class="form__success" role="status" aria-live="polite" aria-atomic="true" style="display: none;">
+                        Сообщение успешно отправлено! Я свяжусь с вами в ближайшее время (Нет).
+                    </div>
+                </form>
+            </section>
+
+            <section class="section contact-info" aria-labelledby="contact-info-title">
+                <h2 class="section__title" id="contact-info-title">Контактная информация</h2>
+                <address class="contact-list">
+                    <div class="contact-item">
+                        <span class="contact-item__icon" aria-hidden="true">📧</span>
+                        <a href="mailto:rezpurpserg25@gmail.com" class="contact-item__text" aria-label="Написать на email rezpurpserg25@gmail.com">rezpurpserg25@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-item__icon" aria-hidden="true">📱</span>
+                        <a href="https://github.com/RezarTheSergal" class="contact-item__text" target="_blank" rel="noopener noreferrer" aria-label="Открыть профиль GitHub RezarTheSergal в новой вкладке">GitHub: RezarTheSergal</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-item__icon" aria-hidden="true">📍</span>
+                        <span class="contact-item__text">Москва, Россия</span>
+                    </div>
+                </address>
+            </section>
+        </main>
+
+        <footer class="footer" role="contentinfo">
+            <div class="footer__container">
+                <p class="footer__text">&copy; 2025 Моё портфолио.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>

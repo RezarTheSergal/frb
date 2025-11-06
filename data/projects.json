@@ -1,0 +1,38 @@
+[
+    {
+        "id": "currentSite",
+        "title": "Личный сайт",
+        "description": "Сайт-портфолио, оформленный с использованием HTML, CSS и JS. Обновлен 16.10.2025, 10:34. Включает адаптивность к мобилкам, приятный дизайн и вареники :D",
+        "image": "../images/image.avif",
+        "category": "html",
+        "tech": "HTML, CSS, JS",
+        "liveLink": "/",
+        "codeLink": "https://github.com/RezarTheSergal/meowzo"
+    },
+    {
+        "id": "vrchatSite",
+        "title": "Сайт на заказ",
+        "description": "Сайт на заказ от одной группы в вк. Включает в себя несколько страничек с товарами, услугами и их описанием. В процессе разработки.",
+        "image": "../images/group.avif",
+        "category": "html",
+        "tech": "HTML, CSS, JS",
+        "liveLink": "https://rezarthesergal.github.io/meowzo",
+        "codeLink": "https://github.com/RezarTheSergal/meowzo"
+    },
+    {
+        "id": "texture",
+        "title": "Текстурка на заказ",
+        "description": "Текстурка друга на заказ. Завершено 12.10.2025",
+        "image": "../images/banner-friend.avif",
+        "category": "substance",
+        "tech": "Substance Painter, Unity"
+    },
+    {
+        "id": "vareniki",
+        "title": "Вареники",
+        "description": "Вкусные вареники, за недорого. Завершено 10.10.2025.",
+        "image": "../images/pierogi.avif",
+        "category": "other",
+        "tech": "Еда"
+    }
+]

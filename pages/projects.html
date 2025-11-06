@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Проекты по веб-разработке и 3D-дизайну">
+    <title>Портфолио - Проекты</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="icon" href="../images/icons/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+    <div class="page">
+        <header class="header" role="banner">
+            <div class="header__container">
+                <h1 class="header__title">Моё портфолио</h1>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему оформления" aria-pressed="false">
+                    <span aria-hidden="true">🌙</span>
+                    <span class="sr-only">Переключить тему оформления</span>
+                </button>
+            </div>
+        </header>
+
+        <nav class="nav" role="navigation" aria-label="Основная навигация">
+            <div class="nav__container">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a class="nav__link" href="../index.html">Главная</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="diary.html">Дневник</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link nav__link--active" href="projects.html" aria-current="page">Проекты</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="content" id="main-content" role="main">
+            <section class="section projects" aria-labelledby="projects-title">
+                <h2 class="section__title" id="projects-title">Мои проекты</h2>
+
+                <div class="filter" role="group" aria-label="Фильтр проектов по категориям">
+                    <button 
+                        class="filter__button filter__button--active" 
+                        data-filter="all" 
+                        aria-pressed="true"
+                        aria-label="Показать все проекты">
+                        Все
+                    </button>
+                    <button 
+                        class="filter__button" 
+                        data-filter="html" 
+                        aria-pressed="false" 
+                        aria-label="Показать только HTML проекты">
+                        HTML
+                    </button>
+                    <button 
+                        class="filter__button" 
+                        data-filter="substance" 
+                        aria-pressed="false"
+                        aria-label="Показать только Substance Painter проекты">
+                        Substance Painter
+                    </button>
+                    <button 
+                        class="filter__button" 
+                        data-filter="other" 
+                        aria-pressed="false"
+                        aria-label="Показать другие проекты">
+                        Другое
+                    </button>
+                </div>
+
+                <div 
+                    class="cards projects-container" 
+                    id="projectsContainer" 
+                    role="region" 
+                    aria-live="polite" 
+                    aria-atomic="false"
+                    aria-label="Список проектов">
+                    <!-- Карточки проектов добавляются через JavaScript -->
+                </div>
+
+                <div id="noProjectsMessage" class="no-projects" role="status" aria-live="polite" style="display: none;">
+                    <p>Проектов в этой категории пока нет.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer" role="contentinfo">
+            <div class="footer__container">
+                <p class="footer__text">&copy; 2025 Моё портфолио.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно проекта -->
+    <dialog class="modal" id="projectModal" aria-labelledby="modalTitle" aria-describedby="modalDescription" aria-modal="true" role="dialog">
+        <div class="modal__content">
+            <button class="modal__close" onclick="closeProjectModal()" aria-label="Закрыть модальное окно с информацией о проекте">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            
+            <img 
+                src="" 
+                alt="" 
+                class="modal__image" 
+                id="modalImage" 
+                width="600" 
+                height="338"
+                loading="lazy">
+            
+            <h3 class="modal__title" id="modalTitle">Название проекта</h3>
+            <p class="modal__description" id="modalDescription">Описание проекта</p>
+            
+            <nav class="modal__links" id="modalLinks" aria-label="Ссылки проекта">
+                <!-- Ссылки будут вставлены скриптом -->
+            </nav>
+        </div>
+    </dialog>
+
+    <script src="../scripts/main.js"></script>
+</body>
+
+</html>
